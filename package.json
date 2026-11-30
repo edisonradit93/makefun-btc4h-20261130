@@ -1,0 +1,11 @@
+{
+  "name": "makefun-btc4h-20261130",
+  "version": "1.0.0",
+  "description": "Deterministic BTC (cbBTC/USDC) 1-minute bar scalp bot for Make.fun btc-race-4h-20261129-1500",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
